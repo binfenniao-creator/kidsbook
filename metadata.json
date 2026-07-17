@@ -1,0 +1,6 @@
+{
+  "name": "山香幼教理论学习助手",
+  "description": "专为幼儿园教师资格证与教师招聘考试打造的山香《教育理论基础》系统化学习平台。提供层级化知识网络、个性化定制学习方案、高频考点背诵闪卡、全真模拟测评以及AI深度答疑，帮助备考生构建系统体系，攻克薄弱环节。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
